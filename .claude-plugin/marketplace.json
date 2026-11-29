@@ -1,0 +1,30 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "music-skills",
+  "owner": {
+    "name": "meleyal"
+  },
+  "metadata": {
+    "description": "Music production skills: stem separation, audio-to-MIDI, loop and drum slicing, voice conversion, Vital patches, and YouTube/Spotify helpers."
+  },
+  "plugins": [
+    {
+      "name": "music-skills",
+      "description": "Music production skills: stem separation, audio-to-MIDI, loop and drum slicing, voice conversion, Vital patches, and YouTube/Spotify helpers.",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./audio-to-vital-patch",
+        "./convert-voice",
+        "./drums-to-midi",
+        "./extract-loops",
+        "./notes-to-midi",
+        "./separate-stems",
+        "./slice-drum-hits",
+        "./spotify-to-youtube",
+        "./youtube-summary",
+        "./youtube-to-mp3"
+      ]
+    }
+  ]
+}
